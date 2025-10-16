@@ -150,43 +150,84 @@ DesiredCapabilities capabilities = new DesiredCapabilities();
         capabilities.setCapability("tunnel", true);
 ```
 
-## Additional Links
+# Enterprise QA Automation Framework (Cucumber + TestNG + Selenium)
 
-- [Advanced Configuration for Capabilities](https://www.lambdatest.com/support/docs/selenium-automation-capabilities/?utm_source=github&utm_medium=repo&utm_campaign=cucumber-testng-sample)
-- [How To Test Locally Hosted Apps](https://www.lambdatest.com/support/docs/testing-locally-hosted-pages/?utm_source=github&utm_medium=repo&utm_campaign=cucumber-testng-sample)
-- [How To Integrate LambdaTest With CI/CD](https://www.lambdatest.com/support/docs/integrations-with-ci-cd-tools/?utm_source=github&utm_medium=repo&utm_campaign=cucumber-testng-sample)
-
-## Tutorials 📙
-
-Check out our latest tutorials on JUnit automation testing 👇
-
-* [Configure Cucumber Setup In Eclipse And IntelliJ [Tutorial]](https://www.lambdatest.com/blog/configure-cucumber-setup-in-eclipse-and-intellij/?utm_source=github&utm_medium=repo&utm_campaign=cucumber-testng-sample)
-* [How To Use Annotations In Cucumber Framework [Tutorial]](https://www.lambdatest.com/blog/cucumber-annotations-hooks-tutorial/?utm_source=github&utm_medium=repo&utm_campaign=cucumber-testng-sample)
-* [Automation Testing With Selenium, Cucumber & TestNG](https://www.lambdatest.com/blog/automation-testing-with-selenium-cucumber-testng/?utm_source=github&utm_medium=repo&utm_campaign=cucumber-testng-sample)
-* [How To Integrate Cucumber With Jenkins?](https://www.lambdatest.com/blog/cucumber-with-jenkins-integration/?utm_source=github&utm_medium=repo&utm_campaign=cucumber-testng-sample)
-* [Top 5 Cucumber Best Practices For Selenium Automation](https://www.lambdatest.com/blog/cucumber-best-practices/?utm_source=github&utm_medium=repo&utm_campaign=cucumber-testng-sample)
+**Personalized and maintained by:** Sukumar Bose ([GitHub](https://github.com/sukumar0508))  
 
 
-## Documentation & Resources :books:
+---
+
+## Overview
+
+This project is a **professional QA automation framework** designed for **behavior-driven testing (BDD)** using **Cucumber**, **TestNG**, and **Selenium WebDriver**.  
+It provides a scalable, modular, and easy-to-use setup for automating web application tests, demonstrating both **manual testing concepts** and **automation practices**.
+
+---
+
+## Features
+
+- **Behavior-Driven Development (BDD)** using Cucumber  
+- **TestNG Integration** for structured test execution  
+- **Selenium WebDriver** for cross-browser UI automation  
+- Modular and scalable **Page Object Model (POM)** structure  
+- Supports multiple browsers: Chrome, Firefox, Edge  
+- Detailed test reports and logs  
+- Example test scenarios for demonstration
+
+---
+
+## Tools & Technologies Used
+
+| Tool/Technology | Purpose |
+|-----------------|---------|
+| Java            | Programming language for automation scripts |
+| Selenium WebDriver | Browser automation |
+| Cucumber        | BDD framework |
+| TestNG          | Test execution and reporting |
+| Maven           | Build and dependency management |
+| IntelliJ / VS Code | IDE support |
+| Git / GitHub    | Version control |
+
+---
+
+## Setup Instructions
+
+1. **Clone the repository:**
+
+```bash
+git clone https://github.com/sukumar0508/Enterprise-QA-Automation-Framework.git
+cd Enterprise-QA-Automation-Framework
+Install dependencies (Maven will handle this):
+
+bash
+Copy code
+mvn clean install
+Configure WebDriver
+
+Ensure you have ChromeDriver/GeckoDriver in your system path or project folder.
+
+Update driver paths in configuration if required.
+
+Run Tests
+
+From IDE: Run Cucumber Test Runner class (e.g., TestRunner.java)
+
+From Terminal / Maven:
+
+bash
+Copy code
+mvn test
+View Reports
+
+TestNG reports are generated in target/surefire-reports
+
+Cucumber HTML reports are generated in target/cucumber-reports
+
+
+
+
 
       
-Visit the following links to learn more about LambdaTest's features, setup and tutorials around test automation, mobile app testing, responsive testing, and manual testing.
-
-* [LambdaTest Documentation](https://www.lambdatest.com/support/docs/?utm_source=github&utm_medium=repo&utm_campaign=cucumber-testng-sample)
-* [LambdaTest Blog](https://www.lambdatest.com/blog/?utm_source=github&utm_medium=repo&utm_campaign=cucumber-testng-sample)
-* [LambdaTest Learning Hub](https://www.lambdatest.com/learning-hub/?utm_source=github&utm_medium=repo&utm_campaign=cucumber-testng-sample)    
-
-## LambdaTest Community :busts_in_silhouette:
-
-The [LambdaTest Community](https://community.lambdatest.com/?utm_source=github&utm_medium=repo&utm_campaign=cucumber-testng-sample) allows people to interact with tech enthusiasts. Connect, ask questions, and learn from tech-savvy people. Discuss best practises in web development, testing, and DevOps with professionals from across the globe 🌎
-
-## What's New At LambdaTest ❓
-
-To stay updated with the latest features and product add-ons, visit [Changelog](https://changelog.lambdatest.com/) 
-      
-## About LambdaTest
-
-[LambdaTest](https://www.lambdatest.com/?utm_source=github&utm_medium=repo&utm_campaign=cucumber-testng-sample) is a leading test execution and orchestration platform that is fast, reliable, scalable, and secure. It allows users to run both manual and automated testing of web and mobile apps across 3000+ different browsers, operating systems, and real device combinations. Using LambdaTest, businesses can ensure quicker developer feedback and hence achieve faster go to market. Over 500 enterprises and 1 Million + users across 130+ countries rely on LambdaTest for their testing needs.    
 
 ### Features
 
@@ -207,7 +248,4 @@ To stay updated with the latest features and product add-ons, visit [Changelog](
 [<img height="58" width="200" src="https://user-images.githubusercontent.com/70570645/171866795-52c11b49-0728-4229-b073-4b704209ddde.png">](https://accounts.lambdatest.com/register?utm_source=github&utm_medium=repo&utm_campaign=cucumber-testng-sample)
 
       
-## We are here to help you :headphones:
 
-* Got a query? we are available 24x7 to help. [Contact Us](mailto:support@lambdatest.com)
-* For more info, visit - [LambdaTest](https://www.lambdatest.com/?utm_source=github&utm_medium=repo&utm_campaign=cucumber-testng-sample)
